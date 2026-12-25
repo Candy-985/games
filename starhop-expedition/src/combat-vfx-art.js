@@ -12,7 +12,7 @@ export const combatVfxReady=Promise.all(names.map(name=>new Promise(resolve=>{
       ctx.putImageData(pixels,0,0);warmTextures.set(name,canvas);
     }
     resolve(true);
-  };img.onerror=()=>resolve(false);img.src=new URL(`./art/ashen-vfx/${name}.png`,import.meta.url).href;
+  };img.onerror=()=>resolve(false);img.src=new URL(`../assets/art/ashen-vfx/${name}.png`,import.meta.url).href;
 })));
 export const combatFxAvailable=name=>textures.has(name);
 

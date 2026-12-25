@@ -5,9 +5,9 @@ function load(key,path){if(images.has(key))return Promise.resolve(true);return n
 export function loadCampaignTheme(index){
   if(pending.has(index))return pending.get(index);
   const promise=Promise.all([
-    ...['background','stone','foundation','timber','iron'].map(name=>load(`${index}/${name}`,index===0?`./art/ashen-cloister/${name}.png`:`./art/campaign/theme-${index}/${name}.png`)),
-    load(`mob-${index}`,`./art/campaign/mob-${index}.png`),
-    ...[index*2,index*2+1].map(n=>load(`boss-${n}`,`./art/campaign/boss-${n}.png`))
+    ...['background','stone','foundation','timber','iron'].map(name=>load(`${index}/${name}`,index===0?`../assets/art/ashen-cloister/${name}.png`:`../assets/art/campaign/theme-${index}/${name}.png`)),
+    load(`mob-${index}`,`../assets/art/campaign/mob-${index}.png`),
+    ...[index*2,index*2+1].map(n=>load(`boss-${n}`,`../assets/art/campaign/boss-${n}.png`))
   ]).then(result=>{if(result.some(x=>!x)){pending.delete(index);throw Error('campaign art unavailable');}return true;});
   pending.set(index,promise);return promise;
 }

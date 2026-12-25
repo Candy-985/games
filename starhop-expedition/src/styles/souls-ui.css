@@ -44,7 +44,7 @@
 @media (max-width: 700px) { .trial-route-section ol { grid-template-columns: repeat(2, 1fr); } .mobile-playing .trial-interact { bottom: 85px; font-size: 9px; padding: 6px; } .mobile-playing .stamina-hud small { font-size: 7px; } }
 .key-settings { margin-top: 15px; border-top: 1px solid #9cb9aa44; padding-top: 18px; }
 .game-shell { background: #080d19; border-color: #666251; }
-.avatar-mini { background-image: url('./art/ashen-hero/portrait.png') !important; background-size: cover !important; background-position: center !important; image-rendering: pixelated; }
+.avatar-mini { background-image: url('../../assets/art/ashen-hero/portrait.png') !important; background-size: cover !important; background-position: center !important; image-rendering: pixelated; }
 .ember-status-hud { position:absolute;left:30px;top:251px;width:178px;padding:6px 8px;background:#0b1020c9;color:#b6c7ca;font-size:9px;pointer-events:none; }
 .ember-status-hud strong { display:block;color:#d8b68b;font-size:9px;font-weight:400; }
 .ember-status-hud span { display:block;margin-top:4px; }

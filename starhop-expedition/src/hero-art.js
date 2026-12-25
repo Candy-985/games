@@ -1,7 +1,7 @@
 import { selectHeroPose } from './hero-animation.js';
 const names=['run','guard','jump','blade','cast','dodge','hurt'],textures=new Map();
 export const heroArtReady=Promise.all(names.map(name=>new Promise(resolve=>{
-  const image=new Image();image.onload=()=>{textures.set(name,image);resolve(true);};image.onerror=()=>resolve(false);image.src=new URL(`./art/ashen-hero/${name}.png`,import.meta.url).href;
+  const image=new Image();image.onload=()=>{textures.set(name,image);resolve(true);};image.onerror=()=>resolve(false);image.src=new URL(`../assets/art/ashen-hero/${name}.png`,import.meta.url).href;
 })));
 export function drawAshenHero(ctx,h,time,scale=1,awakened=false){
   const pose=selectHeroPose(h,time),image=textures.get(pose.sheet);if(!image)return false;

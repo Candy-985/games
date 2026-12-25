@@ -4,7 +4,7 @@ const names=['root','rock','bat','warden','crate','crate-broken','shrine-off','s
 const textures=new Map();
 export const ashenSpritesReady=Promise.all(names.map(name=>new Promise(resolve=>{
   const img=new Image();img.onload=()=>{textures.set(name,img);resolve(true);};img.onerror=()=>resolve(false);
-  img.src=new URL(`./art/ashen-cloister/${name}.png`,import.meta.url).href;
+  img.src=new URL(`../assets/art/ashen-cloister/${name}.png`,import.meta.url).href;
 })));
 function prop(ctx,name,x,bottom,scale=1,alpha=1){
   const img=textures.get(name);if(!img)return false;
